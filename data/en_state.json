@@ -1,6 +1,6 @@
 {
  "topic": 24,
- "part": 1,
+ "part": 2,
  "story": 14,
  "draft_evening": {
   "lines": [
@@ -134,5 +134,25 @@
    }
   ],
   "bg": "dark misty rainforest canopy aerial shot"
+ },
+ "part1": {
+  "lines": [
+   "If smoke fills your bedroom at night, do not panic and forget the golden rules of survival.",
+   "Leo wakes up to the sharp shriek of a fire alarm piercing the dark midnight silence.",
+   "He has 3 minutes before toxic black smoke makes escape through the hallway completely impossible.",
+   "One. Leo drops low to the floor because the cleanest air stays right near the ground.",
+   "He crawls forward on his hands and knees, keeping his face safely away from the rising ceiling heat.",
+   "Two. He reaches the bedroom door and feels the wooden surface firmly with the back of his hand.",
+   "The wood feels cool, so he opens it carefully while preparing to close it behind him quickly.",
+   "Three. Leo sprints down the hallway and out of the front door into the chilly night air.",
+   "He remembers to close every door behind him to slow the advancing spread of hungry flames.",
+   "Leo stands safely on the wet grass, staring back at his burning home in absolute disbelief.",
+   "He stays safely outside on the lawn and never attempts to run back inside the burning structure.",
+   "It was the textbook survival plan executed with absolute precision under extreme midnight pressure.",
+   "There was just one unexpected problem waiting right there in the freezing darkness."
+  ],
+  "cliffhanger": "His phone is dead, and he has no way to call for emergency help from the freezing street.",
+  "hero": "Leo",
+  "end": "inside"
  }
 }
