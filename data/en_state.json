@@ -1,6 +1,6 @@
 {
  "topic": 25,
- "part": 1,
+ "part": 2,
  "story": 14,
  "draft_evening": {
   "lines": [
@@ -134,5 +134,29 @@
    }
   ],
   "bg": "dark misty rainforest canopy aerial shot"
+ },
+ "part1": {
+  "lines": [
+   "If you see water on the road, do not drive into it under any circumstances.",
+   "Cole drives home at night when heavy rain suddenly floods the highway around his car.",
+   "He has less than 2 minutes to act before fast currents trap his vehicle completely.",
+   "Remember the vital safety rule for flash floods: Turn Around, Don't Drown, every time.",
+   "One. Cole stops his vehicle immediately and prepares to evacuate before it gets swept away.",
+   "Just 12 inches of moving water can carry away most cars on the road.",
+   "Even 6 inches of rushing water can easily knock an adult off their feet.",
+   "Two. If water surrounds the car and rises, get out and move to higher ground.",
+   "Flood water hides deep holes, washed-out roads, and unseen heavy floating debris underneath it.",
+   "Cole unbuckles his seatbelt, opens the car door, and steps out into the dark.",
+   "Three. He turns away from the flooded road and begins to run away to safety.",
+   "Cole safely reaches high ground well before any dangerous wall of water can hit.",
+   "Seconds later, a massive surge of water slams into his abandoned car below him.",
+   "Cole watches from the top of the ridge as dark floodwater washes his vehicle away.",
+   "It was the perfect plan, and Cole did everything right to survive the night.",
+   "There was just one problem, and Cole saw it as the wild water kept rising.",
+   "The rising flood was rapidly surrounding his small hill, leaving him trapped in total darkness."
+  ],
+  "cliffhanger": "Cole made it safely to high ground, but the rapid floodwaters are surrounding his small hill and trapping him in total darkness.",
+  "hero": "Cole",
+  "end": "ground"
  }
 }
