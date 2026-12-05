@@ -1,6 +1,6 @@
 {
  "topic": 27,
- "part": 1,
+ "part": 2,
  "story": 14,
  "draft_evening": {
   "lines": [
@@ -134,5 +134,28 @@
    }
   ],
   "bg": "dark misty rainforest canopy aerial shot"
+ },
+ "part1": {
+  "lines": [
+   "If a hurricane warning sounds at the beach, do not worry about the wind first.",
+   "Cole has 10 minutes before a catastrophic storm surge slams into this low coast at dusk.",
+   "Sirens echo across the sand as official evacuation orders flash on every mobile phone screen.",
+   "He knows that moving water, not howling wind, causes most hurricane deaths along the coast.",
+   "One. Run from the water immediately and leave the dangerous surge zone right now.",
+   "Cole grabs his pack and crosses the sand toward a 10-floor concrete hotel ahead.",
+   "Two. Hide from the wind by seeking shelter inside this reinforced sturdy building immediately.",
+   "He hurries through heavy lobby doors just as wild gusts begin tearing across the shoreline.",
+   "Three. Stay far away from all exterior glass windows and find an interior room.",
+   "Cole moves deep inside the building, shutting solid doors behind him to stay safe.",
+   "He waits calmly inside the reinforced central hallway while darkness settles over the coast outside.",
+   "Outside, a massive wall of dark ocean surge crashes violently against the lower hotel walls.",
+   "The violent ocean completely swallows the beach beneath 12 feet of fast-moving black flood water.",
+   "Cole followed every survival rule, and the concrete structure holds strong against the surge.",
+   "It was the perfect plan. There was just one terrifying problem waiting for him.",
+   "The surge is forcing flood water up the stairs, and downed power lines are sparking below."
+  ],
+  "cliffhanger": "Flood water is rising rapidly up the hotel stairwell while downed power lines spark in the dark water below.",
+  "hero": "Cole",
+  "end": "inside"
  }
 }
