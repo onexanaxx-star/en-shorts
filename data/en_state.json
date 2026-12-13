@@ -1,6 +1,6 @@
 {
  "topic": 31,
- "part": 1,
+ "part": 2,
  "story": 14,
  "draft_evening": {
   "lines": [
@@ -134,5 +134,27 @@
    }
   ],
   "bg": "dark misty rainforest canopy aerial shot"
+ },
+ "part1": {
+  "lines": [
+   "If a midnight blizzard traps your car on the highway, do not try walking for help.",
+   "Mark sits stranded in freezing darkness with zero visibility and subzero winds howling outside his windshield.",
+   "Wet heavy snow slams across the lanes, burying tires and cutting off the entire interstate tonight.",
+   "Freezing temperatures threaten hypothermia within 60 minutes, so Mark commits to staying inside his vehicle.",
+   "His car provides vital shelter, and search rescue crews can spot vehicles much faster than pedestrians.",
+   "One. He steps outside briefly and clears every inch of packed snow from the exhaust pipe.",
+   "A blocked tailpipe quickly forces deadly carbon monoxide gas directly back inside the closed passenger cabin.",
+   "Two. He cracks a side window slightly before running the engine for just 10 minutes.",
+   "Running heat for 10 minutes each hour conserves fuel while keeping dangerous fumes properly vented outside.",
+   "Three. Mark ties a bright cloth to his exterior door handle to signal passing road crews.",
+   "He turns on the vehicle inside dome light so emergency rescue teams can spot him tonight.",
+   "Warm air fills the cabin while the glowing light shines brightly against the thick falling whiteout.",
+   "Mark checks his dashboard clock, safely prepared to repeat the cycle through the long freezing night.",
+   "It was the perfect survival plan. There was only one terrifying problem waiting in the dark.",
+   "A massive snow drift slides off the embankment, burying the rear exhaust pipe completely under ice."
+  ],
+  "cliffhanger": "A heavy snow drift slides off the road embankment, burying the car tailpipe in packed ice while the heater runs.",
+  "hero": "Mark",
+  "end": "inside"
  }
 }
