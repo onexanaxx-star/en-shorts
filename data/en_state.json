@@ -1,6 +1,6 @@
 {
  "topic": 32,
- "part": 1,
+ "part": 2,
  "story": 14,
  "draft_evening": {
   "lines": [
@@ -134,5 +134,28 @@
    }
   ],
   "bg": "dark misty rainforest canopy aerial shot"
+ },
+ "part1": {
+  "lines": [
+   "If you plunge through frozen lake ice, do not fight the water or gasp in panic.",
+   "Cole crashes into the black water during a routine afternoon walk across the frozen lake.",
+   "The ice shatters violently beneath his boots, pulling his entire body into the freezing dark.",
+   "He remembers the 1-10-1 rule, giving him exactly 10 minutes of useful movement to survive.",
+   "One. Cole fights cold shock by floating still for 1 full minute to control breathing.",
+   "He keeps his head dry above the surface while his racing heart slowly stabilizes itself.",
+   "Two. He rotates his body back toward the exact direction he had just walked from.",
+   "That specific section of ice supported his weight safely only moments before the sudden break.",
+   "Three. Cole places both arms flat on the shelf and kicks his legs rapidly behind.",
+   "His kicking lifts his hips horizontal with the surface, letting him pull his torso up.",
+   "He remembers never to stand up, staying low to distribute his body weight evenly across.",
+   "Cole rolls his soaked body sideways across the slick surface away from the fractured hole.",
+   "He slowly crawls on his stomach toward the tree-lined shore waiting several yards ahead.",
+   "He reaches the snowy bank near the trees, executing the textbook self rescue steps flawlessly.",
+   "It was the perfect escape plan, but there was just 1 brutal problem remaining now.",
+   "His soaked clothes are already freezing solid in the wind, 1 hour before total collapse."
+  ],
+  "cliffhanger": "Cole has escaped the icy water, but his soaked clothes are rapidly freezing solid in sub-zero wind with an hour before hypothermia causes unconsciousness.",
+  "hero": "Cole",
+  "end": "door"
  }
 }
