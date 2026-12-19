@@ -1,6 +1,6 @@
 {
  "topic": 34,
- "part": 1,
+ "part": 2,
  "story": 14,
  "draft_evening": {
   "lines": [
@@ -134,5 +134,27 @@
    }
   ],
   "bg": "dark misty rainforest canopy aerial shot"
+ },
+ "part1": {
+  "lines": [
+   "If wildfire blocks the road out of your forest home, do not panic and wait.",
+   "Waiting is the most dangerous choice you can make when fire approaches fast at dusk.",
+   "Mark faces this exact terrifying reality as orange flames roar toward his wooden cabin.",
+   "He remembers that leaving early is crucial, but now the main exit is fully blocked.",
+   "A wooden cabin nearby looks tempting, but entering it during a wildfire is a fatal trap.",
+   "One. Mark spots bare ground with very little fuel just beyond the tree line.",
+   "Two. He refuses to enter the cabin and runs away from the massive wall of fire.",
+   "Three. He reaches the cleared rocky area safely and drops down close to the earth.",
+   "He crouches low and waits as the extreme heat and smoke fill the darkening air.",
+   "The official safety advice proves that bare ground offers a much better chance to survive.",
+   "He watches the flames pass by overhead while staying low in the rocky clearing.",
+   "The immediate wall of fire finally moves past his safe spot into the distance.",
+   "Mark survived the first terrifying wave by following the correct wildfire survival steps.",
+   "It was the perfect plan to escape the flames. There was just one problem.",
+   "Thick smoke drops the temperature rapidly, and freezing night air begins to freeze his clothes."
+  ],
+  "cliffhanger": "Mark survived the fire, but now freezing night temperatures threaten to cause hypothermia as his clothes grow cold.",
+  "hero": "Mark",
+  "end": "ground"
  }
 }
