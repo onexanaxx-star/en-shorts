@@ -1,6 +1,6 @@
 {
- "topic": 35,
- "part": 2,
+ "topic": 36,
+ "part": 1,
  "story": 14,
  "draft_evening": {
   "lines": [
@@ -134,28 +134,5 @@
    }
   ],
   "bg": "dark misty rainforest canopy aerial shot"
- },
- "part1": {
-  "lines": [
-   "If a tornado warning hits your town at dusk, do not stay outside in your yard.",
-   "The sky turns an eerie green as heavy winds begin to howl across the neighborhood.",
-   "Mark hears the sirens wailing loudly while the violent storm approaches his wooden house.",
-   "He has only 60 seconds to find safety before the destructive winds destroy everything.",
-   "Mark quickly abandons the open yard and rushes inside the sturdy family home.",
-   "One. Go to the basement, or an interior room on the lowest floor with no windows.",
-   "Mark hurries down the wooden stairs to reach the dark basement safely without any delay.",
-   "Two. Put as many walls as possible between you and the outside world now.",
-   "He positions himself deep in the underground room away from the fragile exterior glass walls.",
-   "Three. Cover your head and neck with your arms, a mattress or heavy helmets.",
-   "Mark crouches low on the concrete floor and protects his head tightly with his strong arms.",
-   "Debris slams against the house above as the powerful tornado roar shakes the ground.",
-   "The terrifying winds finally pass over the property and leave absolute silence in the dark.",
-   "Mark survived the terrifying funnel cloud by following every single rule of survival.",
-   "It was the perfect plan for the disaster. There was just one dangerous problem left.",
-   "Rising flood water begins to pour rapidly through the basement door and blocks his exit."
-  ],
-  "cliffhanger": "Rising flood water begins to pour rapidly through the basement door and blocks his exit.",
-  "hero": "Mark",
-  "end": "inside"
  }
 }
