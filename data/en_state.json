@@ -1,6 +1,6 @@
 {
- "topic": 36,
- "part": 2,
+ "topic": 37,
+ "part": 1,
  "story": 14,
  "draft_evening": {
   "lines": [
@@ -134,28 +134,5 @@
    }
   ],
   "bg": "dark misty rainforest canopy aerial shot"
- },
- "part1": {
-  "lines": [
-   "If your car breaks down in a desert, do not walk away across the open sand.",
-   "Mark must survive 6 hours until evening after his car engine fails in the desert.",
-   "The extreme heat hits the desert floor instantly, raising his core body temperature very fast.",
-   "Mark knows he must make smart choices to survive until help can spot him.",
-   "One. Stay near the vehicle because a car is much easier to spot than a person.",
-   "He pops the car hood wide open to signal passing search planes from far away.",
-   "Mark walks to a big rock nearby to stay in the shade during hottest hours.",
-   "Two. Rest in the shade during the hottest hours and move only when it cools.",
-   "Moving in midday heat drains vital energy, so he waits for early morning or evening.",
-   "Three. Drink the water you have when thirsty without holding back to ration your supply.",
-   "Rationing water while your body overheats in the desert sun does not help you survive.",
-   "He saves his phone battery for when he gets signal and uses a mirror to signal.",
-   "Mark waves his arms toward the horizon from the rock shade to attract rescue crews.",
-   "Everything is set, and Mark is ready to endure the harsh desert heat safely.",
-   "It was a solid plan, but there was just one terrible problem facing him.",
-   "The scorching midday sun moves directly overhead, completely destroying his rock shade."
-  ],
-  "cliffhanger": "The noon sun moves directly overhead, eliminating the rock's shade and exposing Mark to severe heat.",
-  "hero": "Mark",
-  "end": "door"
  }
 }
