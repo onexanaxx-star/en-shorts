@@ -1,6 +1,6 @@
 {
- "topic": 37,
- "part": 2,
+ "topic": 38,
+ "part": 1,
  "story": 14,
  "draft_evening": {
   "lines": [
@@ -134,29 +134,5 @@
    }
   ],
   "bg": "dark misty rainforest canopy aerial shot"
- },
- "part1": {
-  "lines": [
-   "If an avalanche catches you on a mountain slope, do not try to outrun it downhill.",
-   "Cole is skiing alone near a rock overhang when the white snowpack suddenly fractures above him.",
-   "A massive wall of snow roars downward at violent speed, giving him only 15 minutes to survive.",
-   "One. Try to get off the breaking slab by moving sideways before it sweeps you down.",
-   "Cole scrambles hard toward the rock overhang, but the rushing wave of snow slams into his body.",
-   "Two. If you are swept away, fight hard to stay on the snow surface with swimming motions.",
-   "He kicks frantically and dumps his heavy backpack to keep his head above the moving white mass.",
-   "The mountain churns like an icy ocean, dragging him under the heavy tumbling currents of snow.",
-   "Three. As the snow slows down, push one hand upward toward the sky immediately.",
-   "At the exact same second, cup your other arm tight in front of your mouth and nose.",
-   "Cole crouches under the rock overhang and seals his curved forearm tight across his face.",
-   "This creates a critical air pocket to protect his breathing before the freezing mountain locks tight.",
-   "The snow finally stops moving, freezing instantly into concrete around his buried body and chest.",
-   "Cole stretches his free arm upward and waves a hand out through the white crust.",
-   "It was the perfect plan, executed exactly by the book.",
-   "There was just one catastrophic problem.",
-   "His emergency rescue beacon is still switched off, buried deep inside his dumped backpack under the snow."
-  ],
-  "cliffhanger": "Cole made an air pocket and poked a hand out, but his avalanche rescue beacon was ditched with his backpack under tons of snow.",
-  "hero": "Cole",
-  "end": "door"
  }
 }
