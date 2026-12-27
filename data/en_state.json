@@ -1,6 +1,6 @@
 {
  "topic": 38,
- "part": 1,
+ "part": 2,
  "story": 14,
  "draft_evening": {
   "lines": [
@@ -134,5 +134,28 @@
    }
   ],
   "bg": "dark misty rainforest canopy aerial shot"
+ },
+ "part1": {
+  "lines": [
+   "If a fire alarm wakes you at night, do not stand up to search for shoes.",
+   "Mark wakes up at 2 in the morning to thick smoke filling his dark home.",
+   "Blinding smoke fills the bedroom, leaving Mark with only 2 minutes to reach safety.",
+   "One. Get low and go because smoke rises, keeping cleaner air near the floor.",
+   "Mark crouches low on the floor immediately to breathe the cleanest air below.",
+   "Two. Feel the door with the back of your hand before opening.",
+   "Mark feels the bedroom door with the back of his hand to check for heat.",
+   "It is cool, so he opens the door and closes doors behind him immediately.",
+   "Closing doors behind you slows the fire and buys precious time to escape.",
+   "Three. Get out, stay out, and call for help from outside without going back inside.",
+   "Mark runs away out of the house and stands safely in the yard.",
+   "He stays outside safely because official safety rules state never go back inside.",
+   "Massive fire bursts from the home, engulfing the roof in giant orange flames.",
+   "Raging flames consume the structure as smoke pours into the dark night sky.",
+   "It was the perfect plan, and Mark escaped the house in 2 minutes.",
+   "There was just one problem: he must call for help from outside without a phone."
+  ],
+  "cliffhanger": "Mark made it outside safely, but now he must call for help from outside without his phone while the fire consumes his home.",
+  "hero": "Mark",
+  "end": "inside"
  }
 }
