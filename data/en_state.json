@@ -1,6 +1,6 @@
 {
  "topic": 39,
- "part": 1,
+ "part": 2,
  "story": 14,
  "draft_evening": {
   "lines": [
@@ -134,5 +134,27 @@
    }
   ],
   "bg": "dark misty rainforest canopy aerial shot"
+ },
+ "part1": {
+  "lines": [
+   "If you spot a flooded highway at night, never drive directly into the dark water.",
+   "Mark stops his car as rising water surrounds his tires on the pitch black road.",
+   "Always remember the ultimate survival advice for flash floods: Turn Around, Don't Drown.",
+   "Never drive forward because flood water hides deep holes, washed-out roads, and dangerous debris.",
+   "Just 12 inches of moving water can easily carry away most full-sized passenger cars.",
+   "One. Mark unbuckles his seatbelt immediately and gets ready to exit his vehicle.",
+   "Two. He opens the car door quickly and steps outside into the shallow current.",
+   "Three. Mark begins to run away toward the elevated concrete slope beside the highway.",
+   "He moves fast because just 6 inches of water can knock an adult off feet.",
+   "Mark reaches the high ground safely and stands far above the dangerous flooded asphalt.",
+   "Seconds later, a massive surge of dark rushing water hits the abandoned highway below.",
+   "The violent current sweeps Mark's heavy car down the road like a tiny plastic toy.",
+   "He escaped to safety just in time by getting out and reaching higher ground.",
+   "It was the perfect plan, and Mark managed to survive the sudden dangerous flood.",
+   "There was just one problem, as the dark water kept rising higher toward his position."
+  ],
+  "cliffhanger": "Mark made it safely to high ground, but the flood waters continue to rapidly rise toward his position in the darkness.",
+  "hero": "Mark",
+  "end": "ground"
  }
 }
