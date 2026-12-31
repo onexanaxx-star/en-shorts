@@ -1,6 +1,6 @@
 {
  "topic": 40,
- "part": 1,
+ "part": 2,
  "story": 14,
  "draft_evening": {
   "lines": [
@@ -134,5 +134,28 @@
    }
   ],
   "bg": "dark misty rainforest canopy aerial shot"
+ },
+ "part1": {
+  "lines": [
+   "If thunder roars above the tree line, do not assume you are safe outside.",
+   "Cole is stranded on an exposed mountain ridge at dusk with 10 minutes left.",
+   "Sudden lightning cracks across the peak, bringing an explosive boom that shakes the ground.",
+   "Terrified hikers panic and cluster together along the narrow, rocky trail in total chaos.",
+   "One. Get off peaks and ridges right away and head down the mountain immediately.",
+   "Cole sprints down the slope as rain begins lashing against the bare granite stones.",
+   "He watches the panicked group bunch together, creating an easy target for deadly strikes.",
+   "Two. Spread a group out so one strike does not hit everyone at once.",
+   "Cole screams through the howling wind, forcing each hiker to separate along the path.",
+   "Ahead, hikers sprint toward a giant lone pine tree beside an old wire fence.",
+   "Three. Never shelter under a lone tree or near metal fences during a storm.",
+   "Cole waves them away from the tree and points toward a low rock overhang.",
+   "He ducks beneath the deep stone ledge, pulling his limbs tightly to his chest.",
+   "The hikers spread out across the lower slope as freezing hail starts to fall.",
+   "Cole followed every single survival rule. It was the absolute perfect mountain escape plan.",
+   "There was just one problem, because when thunder roars, no place outside is safe."
+  ],
+  "cliffhanger": "Cole sheltered under a rock overhang, but official rules state no place outside is safe from lightning and the nearest building is miles down.",
+  "hero": "Cole",
+  "end": "inside"
  }
 }
